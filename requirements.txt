@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+redis
+pydantic-settings
+prometheus-client
+pytest
+pytest-asyncio
+locust
