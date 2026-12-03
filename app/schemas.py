@@ -20,9 +20,9 @@ class GenerateRequest(BaseModel):
 
     seed: int =42
 
-class GeenerateResponse(BaseModel):
+class GenerateResponse(BaseModel):
     response: str
     model: str
     cached: bool
-    latencey: float
+    latency_ms: float
 
